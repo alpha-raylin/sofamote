@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac 版 Sofamote</title>
+<meta name="description" content="讓 Sofamote 遙控器自動切換平台、調整更多平台的倍速，並一鍵略過片頭。">
+<link rel="stylesheet" href="../style.css">
+<style>
+.get { display: inline-block; margin: 1.2rem 0 .4rem; padding: .85rem 1.8rem; border-radius: 999px; background: var(--ink); color: var(--page); font-weight: 600; text-decoration: none; }
+.get[aria-disabled="true"] { opacity: .45; cursor: default; }
+ol.steps { list-style: none; padding: 0; margin: 1.5rem 0 0; counter-reset: step; }
+ol.steps li { counter-increment: step; position: relative; padding: 0 0 1.6rem 3.2rem; }
+ol.steps li::before { content: counter(step); position: absolute; left: 0; top: -.1rem; width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; font-weight: 700; font-size: .95rem; }
+ol.steps li:not(:last-child)::after { content: ""; position: absolute; left: 1.05rem; top: 2.2rem; bottom: .2rem; width: 1px; background: var(--line); }
+ol.steps strong { display: block; }
+ol.steps span { color: var(--soft); }
+.gains { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .8rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.gains li { border: 1px solid var(--line); border-radius: 1rem; padding: 1rem 1.1rem; }
+.gains strong { display: block; }
+.gains span { color: var(--soft); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../">Sofamote</a></nav>
+<h1>Mac 版 Sofamote</h1>
+<p class="meta">免費。裝在你要遙控的那台 Mac 上，iPhone 的遙控器就會多出這些功能。</p>
+
+<ul class="gains">
+<li><strong>自動切換平台</strong><span>遙控器跟著你正在看的網站切換，並顯示片名。</span></li>
+<li><strong>更多平台的倍速</strong><span>Netflix、Disney+、Prime Video、HBO Max 也能調。</span></li>
+<li><strong>一鍵略過</strong><span>片頭或廣告可以略過時，播放鍵會變成略過鍵。</span></li>
+</ul>
+
+<a class="get" aria-disabled="true">下載即將開放</a>
+<p class="meta">需要 macOS 15 或以上。</p>
+
+<h2>安裝</h2>
+<ol class="steps">
+<li><strong>下載並打開 Sofamote</strong><span>把它拖進「應用程式」再打開。選單列會出現一個沙發圖示。</span></li>
+<li><strong>允許輔助使用</strong><span>照視窗的指示，在「系統設定 → 隱私權與安全性 → 輔助使用」打開 Sofamote。這讓它看得出你在用哪個影音平台。</span></li>
+<li><strong>在瀏覽器啟用 Sofamote</strong><span>瀏覽器會問你要不要啟用 Sofamote 擴充功能，按「啟用」。倍速和略過需要它。</span></li>
+<li><strong>在 iPhone 上打開 Sofamote</strong><span>連到這台 Mac 之後就會自動接上，不用再配對一次。</span></li>
+</ol>
+
+<p><a href="../privacy/">隱私權政策</a></p>
+
+<hr>
+
+<div lang="en">
+<h1>Sofamote for Mac</h1>
+<p class="meta">Free. Install it on the Mac you control, and the remote on your iPhone gains the following.</p>
+<ul class="gains">
+<li><strong>Follows what you watch</strong><span>The remote switches to the site you are on and shows the title.</span></li>
+<li><strong>Speed on more services</strong><span>Netflix, Disney+, Prime Video and HBO Max too.</span></li>
+<li><strong>Skip with one tap</strong><span>When an intro or an ad can be skipped, the play key becomes a skip key.</span></li>
+</ul>
+<a class="get" aria-disabled="true">Download coming soon</a>
+<p class="meta">Requires macOS 15 or later.</p>
+<h2>Setting up</h2>
+<ol class="steps">
+<li><strong>Download and open Sofamote</strong><span>Drag it into Applications and open it. A sofa appears in the menu bar.</span></li>
+<li><strong>Allow Accessibility</strong><span>Follow the window and turn Sofamote on under System Settings → Privacy &amp; Security → Accessibility. This lets it tell which video service you are using.</span></li>
+<li><strong>Turn Sofamote on in your browser</strong><span>The browser asks whether to enable the Sofamote extension. Choose Enable. Speed and skip need it.</span></li>
+<li><strong>Open Sofamote on your iPhone</strong><span>Once it connects to this Mac the two find each other. There is nothing more to pair.</span></li>
+</ol>
+<p><a href="../privacy/">Privacy Policy</a></p>
+</div>
+</main>
+</body>
+</html>
